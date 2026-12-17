@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-082230-1775-PlaneThracklesThroughSixteenVertices",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "76dae2c882002db151734319a7e9b4661e490bfe63d850e3b656ed5ae20e99f8",
+      "source": {
+        "revision": "2ca22f101c268bf97309d5eb0a2f9df88321b2e6",
+        "path": "README.md",
+        "sha256": "5f9d3baaa2a78717b93126f22e66f8420edcadcc535899b522741b6441f9bf98",
+        "authors": [
+          "Ivan Filković"
+        ],
+        "locator": "Problem 30, Status, Theorem 1.1",
+        "prior_credit": "Ivan Filković proves this finite case with computer assistance in Theorem 1.1. The case analysis uses necessary conditions on abstract crossing patterns."
+      },
+      "reading": {
+        "en": {
+          "statement": "Every plane thrackle with $n\\le16$ has $m\\le n$.",
+          "title": "Conway’s bound through sixteen vertices",
+          "value": "The bound covers all graphs up to the stated order."
+        },
+        "zh": {
+          "statement": "若平面单交图有 $n\\le16$ 个顶点，则 $m\\le n$。",
+          "title": "不超过十六个顶点的平面单交图上界",
+          "value": "这条界覆盖指定规模内的全部图。"
+        }
+      }
+    }
+  }
 }
