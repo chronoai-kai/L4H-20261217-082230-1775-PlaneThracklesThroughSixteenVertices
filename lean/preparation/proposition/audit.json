@@ -1,0 +1,37 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "十六点本身在范围内，十七点不由该条处理，零点时只能零边。",
+      "clause": "order",
+      "conclusion": "若边数超过点数就与有限排除定理相矛盾，故得到非严格上界。",
+      "definitions": "顶点通过有限序号嵌入平面，边用不同的有序端点对避免重边。 本条依据为 n ≤ 16。",
+      "dependencies": "抽象交叉模式的不可满足证书仍需从几何图到模式的必要条件。",
+      "hypotheses": "仅对至多十六个顶点的正则单交图断言，不对边数预设独立上限。",
+      "nonvacuity": "三角形三边在公共端点相交且方向不同，是有限范围内的取等例。",
+      "quantifiers": "任取有限顶点边数以及相应的点、端点编号和实参数曲线族。",
+      "scope_and_credit": "有限范围由原文定理一给出，现有模式检查器只负责其中的组合步骤。",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "十六点本身在范围内，十七点不由该条处理，零点时只能零边。",
+      "clause": "conway",
+      "conclusion": "若边数超过点数就与有限排除定理相矛盾，故得到非严格上界。",
+      "definitions": "顶点通过有限序号嵌入平面，边用不同的有序端点对避免重边。 本条依据为 m ≤ n。",
+      "dependencies": "抽象交叉模式的不可满足证书仍需从几何图到模式的必要条件。",
+      "hypotheses": "仅对至多十六个顶点的正则单交图断言，不对边数预设独立上限。",
+      "nonvacuity": "三角形三边在公共端点相交且方向不同，是有限范围内的取等例。",
+      "quantifiers": "任取有限顶点边数以及相应的点、端点编号和实参数曲线族。",
+      "scope_and_credit": "有限范围由原文定理一给出，现有模式检查器只负责其中的组合步骤。",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "b29216181fd97690bf2cdba07a5925044f1c607bc5b65f3b63256dfedaca89a1",
+  "repository": "lean4human/L4H-20261217-082230-1775-PlaneThracklesThroughSixteenVertices",
+  "reviewer_operation": "site-review-EnOR6m7b1RGDN0PpRv7nOP_7sPzfSqzwDYRtZLvj4sM",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "任取有限顶点边数以及相应的点、端点编号和实参数曲线族。顶点通过有限序号嵌入平面，边用不同的有序端点对避免重边。仅对至多十六个顶点的正则单交图断言，不对边数预设独立上限。若边数超过点数就与有限排除定理相矛盾，故得到非严格上界。十六点本身在范围内，十七点不由该条处理，零点时只能零边。三角形三边在公共端点相交且方向不同，是有限范围内的取等例。抽象交叉模式的不可满足证书仍需从几何图到模式的必要条件。有限范围由原文定理一给出，现有模式检查器只负责其中的组合步骤。Filković 第2页定理1.1排除至多十六点且边多于点的图。核对固定版本 Theorem.lean 第70至82行，其证书处理抽象模式，仍需证明几何图给出所需模式。",
+  "source_digest": "5f9d3baaa2a78717b93126f22e66f8420edcadcc535899b522741b6441f9bf98",
+  "target_id": "proposition"
+}
