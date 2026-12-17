@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "76dae2c882002db151734319a7e9b4661e490bfe63d850e3b656ed5ae20e99f8",
-      "source": {
-        "revision": "2ca22f101c268bf97309d5eb0a2f9df88321b2e6",
-        "path": "README.md",
-        "sha256": "5f9d3baaa2a78717b93126f22e66f8420edcadcc535899b522741b6441f9bf98",
-        "authors": [
-          "Ivan Filković"
-        ],
-        "locator": "Problem 30, Status, Theorem 1.1",
-        "prior_credit": "Ivan Filković proves this finite case with computer assistance in Theorem 1.1. The case analysis uses necessary conditions on abstract crossing patterns."
-      },
       "reading": {
         "en": {
           "statement": "Every plane thrackle with $n\\le16$ has $m\\le n$.",
@@ -35,7 +23,43 @@
           "title": "不超过十六个顶点的平面单交图上界",
           "value": "这条界覆盖指定规模内的全部图。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "The cutoff includes sixteen. Empty graphs and isolated vertices are allowed. The implication makes no claim for seventeen vertices.",
+        "correspondence": {
+          "conclusion": "Every plane thrackle with $n\\le16$ has $m\\le n$.",
+          "correspondence": "The existing verification of the pattern checker leaves the passage from a drawing to the finite cases as a separate proof obligation.",
+          "definitions": "The endpoints are ordered by label and their ordered pairs are unique. Injectivity on the closed interval makes unique parameter pairs equivalent to unique common points. Tangent vectors are nonzero and never proportional at a meeting. Only the interval is drawn. Smooth continuation beyond its endpoints imposes no global incidence conditions.",
+          "hypotheses": "Draw a finite simple graph with $n$ distinct vertices and $m$ edges in the real plane. Edges are regular smooth simple arcs avoiding vertices in their interiors. Each pair meets exactly once, with distinct tangent lines, including at shared endpoints.",
+          "reviewer": "site-review-EnOR6m7b1RGDN0PpRv7nOP_7sPzfSqzwDYRtZLvj4sM",
+          "scope": "The paper allows simple Jordan arcs with proper crossings. Our smooth transverse arcs satisfy that requirement. Multiple crossings at the same point can be separated in small disjoint disks by perturbing the local chord arrangement, preserving each pairwise crossing. Coercing the top extended natural into WithTop gives smoothness at every finite order. See Mathlib, ContDiff/FTaylorSeries.lean, lines 118–120. Continue each regular arc slightly past its endpoints in local coordinates. Multiply its ambient coordinates by a smooth cutoff equal to one near the closed interval and supported inside the extension. Extending by zero then gives a smooth map on the real line with the same drawing and tangents.",
+          "source_statement": "Every plane thrackle with $n\\le16$ has $m\\le n$."
+        },
+        "dependencies": "Finite types, real arithmetic, smoothness and derivatives of curves in real product spaces.",
+        "domains": "Finite indices for vertices and edges, real parameters in the closed unit interval, real coordinate pairs in the plane.",
+        "evidence": {
+          "audit_sha256": "260205ac28a1191bf2006a6a751c6051f832334d095a682a7484af50101e4285",
+          "owner_pull_request": 1,
+          "proposal_sha256": "b29216181fd97690bf2cdba07a5925044f1c607bc5b65f3b63256dfedaca89a1"
+        },
+        "nonvacuity": "Place any finite set of distinct points on a line and take no edges. A single segment also works when there are at least two vertices. Three noncollinear vertices joined as a triangle attain equality in Conway’s inequality.",
+        "preparer": "site-publication-2ca22f101c268bf97309d5eb0a2f9df88321b2e6",
+        "reviewer": "site-review-EnOR6m7b1RGDN0PpRv7nOP_7sPzfSqzwDYRtZLvj4sM",
+        "source_sha256": "5f9d3baaa2a78717b93126f22e66f8420edcadcc535899b522741b6441f9bf98",
+        "target_digest": "76dae2c882002db151734319a7e9b4661e490bfe63d850e3b656ed5ae20e99f8"
+      },
+      "source": {
+        "authors": [
+          "Ivan Filković"
+        ],
+        "locator": "Problem 30, Status, Theorem 1.1",
+        "path": "README.md",
+        "prior_credit": "Ivan Filković proves this finite case with computer assistance in Theorem 1.1. The case analysis uses necessary conditions on abstract crossing patterns.",
+        "revision": "2ca22f101c268bf97309d5eb0a2f9df88321b2e6",
+        "sha256": "5f9d3baaa2a78717b93126f22e66f8420edcadcc535899b522741b6441f9bf98"
+      },
+      "state": "ready",
+      "target_digest": "76dae2c882002db151734319a7e9b4661e490bfe63d850e3b656ed5ae20e99f8"
     }
   }
 }
