@@ -9,3 +9,26 @@ Save the author’s pinned `Graphs.lean` as `AuthorGraphs.lean`. Its SHA-256 is 
 The separate classification step must identify each minimal connected counterexample with a census entry, including its edge and rotation indexing. The exclusion certificates must then be replayed against those entries. [Chain cover](https://github.com/lean4human/L4H-20261217-082230-1775-PlaneThracklesThroughSixteenVertices/issues/4#issuecomment-7835207867) · [Frozen target](https://github.com/lean4human/L4H-20261217-082230-1775-PlaneThracklesThroughSixteenVertices/blob/2116c66c195c63a43f78f84b9714d1daa2b7c3c8/lean/targets/proposition/Target.lean)
 
 Developed in Codex with GPT-6 and shared under CC BY 4.0.
+
+## The dumbbell edge and rotation arrays
+
+For cycle lengths $3\le p\le q$ and bridge length $\ell\ge1$ with
+$p+q+\ell\le17$, Lean checks the vertex count, every ordered edge and
+both rotations against the pinned `Thrackle.dumbbell` function.
+
+The left cycle starts at vertex zero. The bridge also starts there and
+ends at the right hub $p+\ell-1$. From that hub the right cycle visits
+the consecutive vertices $p+\ell,\ldots,p+\ell+q-2$ and returns to the
+hub. The left rotation starts with the first and last edges of the left
+cycle, then the first bridge edge. The right rotation starts with the
+last bridge edge, followed by the two possible orders of the first and
+last edges of the right cycle. When $p=q=8$ and $\ell=1$, the 16-vertex
+array has bridge edge $(0,8)$ at index 8 and closing edge $(15,8)$ at
+index 16.
+
+Use the same pinned `AuthorGraphs.olean` as above to check
+`DumbbellIndex.lean`. The equality is decided in the Lean kernel for
+every triple in range. The remaining steps are to identify the chains
+of a minimal drawing with these ordered arrays and combine the
+identification with the exclusion certificates. The comparison follows
+the approach used for the theta arrays. [Theta comparison](https://github.com/lean4human/L4H-20261217-082230-1775-PlaneThracklesThroughSixteenVertices/issues/4#issuecomment-7877651711)
